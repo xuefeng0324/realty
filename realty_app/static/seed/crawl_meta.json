@@ -1,10 +1,10 @@
 {
   "csv_url": "https://cdn.jsdelivr.net/gh/xuefeng0324/realty@main/realty_app/static/seed/listings.csv",
   "meta_url": "https://cdn.jsdelivr.net/gh/xuefeng0324/realty@main/realty_app/static/seed/crawl_meta.json",
-  "sha256": "81900e3867b1e48d",
-  "snapshot_sha256": "a67f75276949a5c6",
+  "sha256": "3cfca7751b5e3ef7",
+  "snapshot_sha256": "c86eb4db8fb2c66a",
   "schema_version": 2,
-  "row_count": 2225,
+  "row_count": 2282,
   "file_count": 58,
   "row_counts": {
     "admin_districts.csv": 24,
@@ -28,11 +28,11 @@
     "layout_distribution.csv": 78,
     "life_convenience.csv": 52,
     "listing_freshness.csv": 54,
-    "listing_keyword.csv": 56,
-    "listing_school_premium.csv": 2225,
-    "listing_tags.csv": 13998,
+    "listing_keyword.csv": 60,
+    "listing_school_premium.csv": 2282,
+    "listing_tags.csv": 14435,
     "listing_tags_summary.csv": 72,
-    "listings.csv": 2225,
+    "listings.csv": 2282,
     "lpr_history.csv": 88,
     "metro_benefit.csv": 49,
     "metro_planning.csv": 21,
@@ -62,10 +62,10 @@
     "schools.csv": 58,
     "shibor.csv": 98,
     "tag_combination.csv": 586,
-    "wangqian_district_weekly.csv": 286,
+    "wangqian_district_weekly.csv": 297,
     "weather.csv": 6,
     "xq_seed.csv": 23
   },
-  "generated_at": "2026-11-23T01:37:35+00:00",
+  "generated_at": "2026-11-30T02:16:24+00:00",
   "source": "full-snapshot"
 }
