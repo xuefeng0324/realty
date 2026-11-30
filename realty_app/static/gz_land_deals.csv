@@ -1,4 +1,5 @@
 city,deal_date,publish_date,district,location,land_use,area_sqm,price_wan,buyer,source_org,source_url
+广州,2026-11-25,2026-11-25,荔湾区,荔湾区东沙国际商贸港LW0703015-CZTB、LW0703021-CZTB地块,居住用地（R2）,30208.66,130498.0,广州市保越房地产开发有限公司,广州市规划和自然资源局,https://ghzyj.gz.gov.cn/ywpd/tdgl/tdjysc/cjgs/content/post_11121386.html
 广州,2026-10-14,2026-10-14,黄埔区,,二类居住用地兼容商业用地（R2/B1）,34822.0,166534.0,,广州市规划和自然资源局,https://ghzyj.gz.gov.cn/ywpd/tdgl/tdjysc/cjgs/content/post_11042485.html
 广州,2026-10-12,2026-10-12,海珠区,海珠区琶洲南区HZ0305401-CZTB地块,二类居住用地兼容其他交通设施用地（R2/S9）,31325.0,381687.0,广州穗鸿置业有限公司,广州市规划和自然资源局,https://ghzyj.gz.gov.cn/ywpd/tdgl/tdjysc/cjgs/content/post_11033513.html
 广州,2026-10-08,2026-10-08,黄埔区,黄埔区鱼珠车辆基地综合体AP0508018一期地块,公共交通场站用地兼容二类居住用地兼容中小学用地、公园绿地兼容道路与交通设施用地（S41/R2/A33、G1/S）,148461.7,410000.0,广州市品隽房地产开发有限公司,广州市规划和自然资源局,https://ghzyj.gz.gov.cn/ywpd/tdgl/tdjysc/cjgs/content/post_11031416.html
@@ -12,4 +13,3 @@ city,deal_date,publish_date,district,location,land_use,area_sqm,price_wan,buyer,
 广州,2026-07-06,2026-07-06,花都区,花都区天贵北路以东、花都大道以南CA0503071地块,二类居住用地（R2）,40090.55,67475.0,广州保泰实业发展有限公司,广州市规划和自然资源局,https://ghzyj.gz.gov.cn/ywpd/tdgl/tdjysc/cjgs/content/post_10889271.html
 广州,2026-06-22,2026-06-22,白云区,白云区黄边北路北侧AB2902026地块,二类居住用地（R2）,23484.0,134937.27,广州穗泰置业有限公司,广州市规划和自然资源局,https://ghzyj.gz.gov.cn/ywpd/tdgl/tdjysc/cjgs/content/post_10861561.html
 广州,2026-05-19,2026-05-19,花都区,花都区东边路以西、花都大道以北CC0604008地块,二类居住用地（R2）,68576.01,75441.0,广州市宝信房地产开发有限公司,广州市规划和自然资源局,https://ghzyj.gz.gov.cn/ywpd/tdgl/tdjysc/cjgs/content/post_10815874.html
-广州,2026-04-14,2026-04-14,荔湾区,荔湾区中山八立交东北侧AL011119地块,二类居住用地R2兼容体育用地A4，交通场站用地S4,26067.26,148762.0,广州金茂置业有限公司,广州市规划和自然资源局,https://ghzyj.gz.gov.cn/ywpd/tdgl/tdjysc/cjgs/content/post_10776298.html
