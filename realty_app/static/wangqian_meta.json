@@ -1,8 +1,8 @@
 {
   "csv_url": "https://cdn.jsdelivr.net/gh/xuefeng0324/realty@main/realty_app/static/daily_wangqian.csv",
   "meta_url": "https://cdn.jsdelivr.net/gh/xuefeng0324/realty@main/realty_app/static/wangqian_meta.json",
-  "sha256": "746335af0fff7a4f",
-  "row_count": 1804,
-  "generated_at": "2026-12-04T02:21:25+00:00",
+  "sha256": "741dd0fb2d232bdb",
+  "row_count": 1816,
+  "generated_at": "2026-12-07T10:17:51+00:00",
   "source": "wangqian"
 }
