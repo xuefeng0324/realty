@@ -1,4 +1,6 @@
 date,on,w1,w2,m1,m3,m6,m9,y1,source,source_url
+2026-12-16,1.256,1.289,1.29,1.36,1.38,1.3962,1.403,1.4129,latest_json,https://www.chinamoney.com.cn/r/cms/www/chinamoney/data/shibor/shibor.json
+2026-12-15,1.252,1.288,1.29,1.3612,1.3799,1.3972,1.4052,1.4141,his_api,https://www.chinamoney.com.cn/ags/ms/cm-u-bk-shibor/ShiborHis
 2026-12-14,1.253,1.2887,1.292,1.3619,1.379,1.3968,1.4069,1.4157,latest_json,https://www.chinamoney.com.cn/r/cms/www/chinamoney/data/shibor/shibor.json
 2026-12-11,1.255,1.273,1.286,1.3635,1.3805,1.398,1.409,1.417,his_api,https://www.chinamoney.com.cn/ags/ms/cm-u-bk-shibor/ShiborHis
 2026-12-10,1.252,1.28,1.284,1.3645,1.3835,1.4025,1.4125,1.4225,his_api,https://www.chinamoney.com.cn/ags/ms/cm-u-bk-shibor/ShiborHis

@@ -1,4 +1,6 @@
 date,usd_cny,usd_per100,eur_per100,jpy_per100,hkd_per100,gbp_per100,source_url
+2026-12-16,6.7061,670.61,721.33,4.1445,85.603,860.82,https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do
+2026-12-15,6.7066,670.66,719.86,4.1431,85.608,861,https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do
 2026-12-14,6.7057,670.57,722.04,4.15,85.64,864.96,https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do
 2026-12-11,6.7088,670.88,721.64,4.1492,85.653,865.47,https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do
 2026-12-10,6.7053,670.53,728.17,4.1567,85.652,872.49,https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do

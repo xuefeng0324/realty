@@ -1,4 +1,7 @@
 date,y3m,y6m,y1y,y3y,y5y,y7y,y10y,y30y,spread_10y_1y,source,source_url
+2026-12-16,1.0603,1.0801,1.0604,1.0828,1.2394,1.3141,1.5018,1.9643,0.4414,cbrc_html,https://yield.chinabond.com.cn/cbweb-cbrc-web/cbrc/showCbrc
+2026-12-15,1.0868,1.1136,1.0804,1.0879,1.2413,1.3181,1.5221,1.988,0.4417,api,https://yield.chinabond.com.cn/cbweb-mn/yc/searchXyFxsyl
+2026-12-14,1.1115,1.1148,1.0934,1.1221,1.2448,1.3258,1.5287,2.0057,0.4353,api,https://yield.chinabond.com.cn/cbweb-mn/yc/searchXyFxsyl
 2026-12-11,1.1126,1.1198,1.1104,1.1347,1.2646,1.3397,1.5173,1.9763,0.4069,cbrc_html,https://yield.chinabond.com.cn/cbweb-cbrc-web/cbrc/showCbrc
 2026-12-10,1.1306,1.1397,1.12,1.1475,1.2783,1.3544,1.545,2.0524,0.425,api,https://yield.chinabond.com.cn/cbweb-mn/yc/searchXyFxsyl
 2026-12-09,1.1417,1.1499,1.1432,1.1569,1.2904,1.3618,1.5578,2.0633,0.4146,api,https://yield.chinabond.com.cn/cbweb-mn/yc/searchXyFxsyl
